@@ -556,7 +556,7 @@ export default function DailyProductionTable() {
           </table>
         </div>
 
-        {/* 🔹 Summary */}
+        /* {/* 🔹 Summary */}
         <div className="summary-card" ref={summaryRef}>
           <h3>
             Summary for{" "}
@@ -583,7 +583,7 @@ export default function DailyProductionTable() {
             Month Income (server): <b>{(monthIncome || 0).toFixed(2)}</b>
           </p>
         </div>
-        {/* 🔹 Floating download button */}
+        {/* 🔹 Floating download button */} */
 <button
   className="floating-whatsapp-btn"
   onClick={handleSendWhatsApp}
