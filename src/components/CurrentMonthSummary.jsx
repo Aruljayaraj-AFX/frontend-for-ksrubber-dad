@@ -242,20 +242,20 @@ const resetWater = async () => {
 const downloadPNG = async () => {
   if (!exportRef.current) return;
 
-  try {
-    const dataUrl = await toPng(exportRef.current, {
-      cacheBust: true,
-      pixelRatio: 2,   // HD image
-      backgroundColor: "#ffffff"
-    });
+  // try {
+  //   const dataUrl = await toPng(exportRef.current, {
+  //     cacheBust: true,
+  //     pixelRatio: 2,   // HD image
+  //     backgroundColor: "#ffffff"
+  //   });
 
-    const link = document.createElement("a");
-    link.download = `monthly-summary-${selectedMonth}.png`;
-    link.href = dataUrl;
-    link.click();
-  } catch (err) {
-    console.error("PNG export failed", err);
-  }
+  //   const link = document.createElement("a");
+  //   link.download = `monthly-summary-${selectedMonth}.png`;
+  //   link.href = dataUrl;
+  //   link.click();
+  // } catch (err) {
+  //   console.error("PNG export failed", err);
+  // }
 }; 
 
 const saveBaseIncome = async () => {
